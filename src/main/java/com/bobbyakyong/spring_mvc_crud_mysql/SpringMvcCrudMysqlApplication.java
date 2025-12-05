@@ -27,9 +27,9 @@ public class SpringMvcCrudMysqlApplication {
      * Consider defining a bean of type 'com.fasterxml.jackson.databind.ObjectMapper' in your configuration.
      * Process finished with exit code 0
      * */
-//    @Bean
-//    public ObjectMapper objectMapper() {
-//        return new ObjectMapper();
-//    }
+    @Bean
+    public ObjectMapper objectMapper() {
+        return new ObjectMapper();
+    }
 
 }
